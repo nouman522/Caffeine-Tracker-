@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Caffeine Intake Tracker</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <h1>Caffeine Tracker ☕</h1>
+
+    <div class="summary">
+      <div class="total">Total: <strong id="total">0</strong> mg</div>
+      <div class="limit">Daily limit: <strong>400 mg</strong></div>
+      <div class="cal">Calories: <strong id="calories">0</strong> kcal</div>
+    </div>
+
+    <div class="progress-wrap" aria-hidden="false">
+      <div id="progress" class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="400" aria-valuenow="0"></div>
+    </div>
+    <div id="status" class="status" aria-live="polite"></div>
+
+    <div class="controls">
+      <div class="options">
+        <label><input type="checkbox" id="milk"> Milk (+50 kcal)</label>
+        <label><input type="checkbox" id="sugar"> Sugar (+16 kcal)</label>
+      </div>
+      <button id="espresso" aria-label="Log an espresso">Espresso (60 mg)</button>
+      <button id="americano" aria-label="Log an americano">Americano (150 mg)</button>
+      <button id="cappuccino" aria-label="Log a cappuccino">Cappuccino (80 mg)</button>
+      <button id="latte" aria-label="Log a latte">Latte (100 mg)</button>
+      <button id="coldbrew" aria-label="Log a cold brew">Cold Brew (200 mg)</button>
+      <button id="reset" class="danger" aria-label="Reset tracker">RESET</button>
+    </div>
+
+    <h2>Log</h2>
+    <ul id="log" class="log" aria-live="polite"></ul>
+
+    <footer class="foot">Tip: The bar turns yellow when you're approaching the 400mg limit and red if you go over.</footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
